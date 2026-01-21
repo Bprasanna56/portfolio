@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prasanna B | Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f4f6f8;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #0f172a;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 40px;
+    }
+
+    header p {
+      font-size: 18px;
+      margin-top: 10px;
+    }
+
+    nav {
+      background: #020617;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #0f172a;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0369a1;
+      padding: 8px 14px;
+      margin: 6px;
+      border-radius: 20px;
+      font-size: 14px;
+    }
+
+    .contact p {
+      margin: 10px 0;
+    }
+
+    footer {
+      background: #020617;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    .fade {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: 0.8s;
+    }
+
+    .fade.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Prasanna B</h1>
+    <p>Web Designer | UI/UX Enthusiast | Computer Science Student</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about" class="fade">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>
+        I am a Computer Science student passionate about web designing,
+        UI/UX, and digital technologies. I aim to enhance my professional
+        skills and contribute to an organization that values learning,
+        responsibility, and growth.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills" class="fade">
+    <h2>Technical Skills</h2>
+    <div class="card skills">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>Python</span>
+      <span>Web Designing</span>
+      <span>UI/UX Design</span>
+      <span>Digital Marketing</span>
+    </div>
+  </section>
+
+  <section id="education" class="fade">
+    <h2>Education</h2>
+    <div class="card">
+      <p><strong>B.Sc Computer Science</strong></p>
+      <p>Nallamuthu Gounder Mahalingam College, Pollachi</p>
+      <p>Bharathiyar University | Pursuing</p>
+    </div>
+
+    <div class="card">
+      <p><strong>HSC</strong> – 64% (2023)</p>
+      <p>Srinivasa Vidhyalaya Matric Higher Secondary School</p>
+    </div>
+
+    <div class="card">
+      <p><strong>SSLC</strong> – 100% (2021)</p>
+      <p>Srinivasa Vidhyalaya Matric Higher Secondary School</p>
+    </div>
+  </section>
+
+  <section id="certificates" class="fade">
+    <h2>Certificates</h2>
+    <div class="card">
+      <ul>
+        <li>UI/UX Design – Codesoft (May–June 2025)</li>
+        <li>Business and Sustainable Development (July 2025)</li>
+        <li>HTML – IIT Bombay</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="fade">
+    <h2>Contact</h2>
+    <div class="card contact">
+      <p><strong>Email:</strong> prasannabsc2023@gmail.com</p>
+      <p><strong>Mobile:</strong> +91 9360479891</p>
+      <p><strong>Languages:</strong> Tamil, English</p>
+      <p><strong>Location:</strong> Udumalaipettai, Tamil Nadu</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Prasanna B | Portfolio</p>
+  </footer>
+
+  <script>
+    const sections = document.querySelectorAll('.fade');
+
+    window.addEventListener('scroll', () => {
+      sections.forEach(sec => {
+        const top = sec.getBoundingClientRect().top;
+        if (top < window.innerHeight - 100) {
+          sec.classList.add('show');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
